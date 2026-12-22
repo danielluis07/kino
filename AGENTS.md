@@ -7,3 +7,15 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## About this App
+
+This is Kino, an open-source alternative to Higgsfield
+
+## Bun First
+
+Prefer Bun for runtime, package management, scripts, and tests. Use alternatives only when necessary
+
+## Code conventions
+
+Before writing or editing any code, read docs/conventions.md
