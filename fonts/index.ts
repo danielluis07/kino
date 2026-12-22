@@ -1,13 +1,13 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Geist_Mono, Inter, Space_Grotesk } from "next/font/google";
 
-export const geistSans = Geist({
-  variable: "--font-geist-sans",
+export const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+
+export const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
+  variable: "--font-space-grotesk",
 });
 
 export const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
+  variable: "--font-geist-mono",
 });
-
-export const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
